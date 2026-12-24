@@ -72,21 +72,14 @@ Let’s create something great together!
           </div>
 
           <div className="flex justify-center lg:justify-end animate-in slide-in-from-right duration-1000">
-            <div className="relative group">
-              <div className="w-84 h-84 rounded-full bg-gradient-to-br from-orange-400 to-red-500 p-2 group-hover:scale-105 transition-transform duration-300">
-                <div className="w-full h-full rounded-full overflow-hidden bg-slate-800">
-                  <Image
-                    src="profile/profile2.jpg?height=400&width=400"
-                    alt="Dawit - Software Developer"
-                    width={400}
-                    height={400}
-                    className="w-full h-96 object-cover"
-                  />
-                </div>
-              </div>
-              {/* Decorative elements */}
-              <div className="absolute -top-4 -left-4 text-orange-400 text-6xl opacity-20 animate-pulse">{"<"}</div>
-              <div className="absolute -bottom-4 -right-4 text-orange-400 text-6xl opacity-20 animate-pulse">{">"}</div>
+            <div className="w-72 h-72 md:w-80 md:h-80 rounded-2xl overflow-hidden border border-slate-700 shadow-xl">
+              <Image
+                src="profile/profile2.jpg?height=400&width=400"
+                alt="Dawit - Software Developer"
+                width={400}
+                height={400}
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>

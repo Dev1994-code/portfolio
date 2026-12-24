@@ -89,6 +89,9 @@ export default function About() {
       My key contributions include building critical backend services for NahuPay, a modern payment processing platform in Ethiopia — encompassing merchant platforms, checkout flows, API documentation, and SDKs that enable smooth user-to-merchant transactions. I also played a major role in Lucy Remit, a high-volume remittance application, where I implemented secure Cybersource payment gateway integration via Bank of Abyssinia APIs, along with real-time webhook and callback mechanisms for instant transaction notifications.
     </p>
     <p>
+      I'm currently part of a large-scale backend team building a comprehensive tax administration system for Ethiopia's Ministry of Revenue, working in Java and Spring Boot across registration, tax accounts, and compliance workflows. Alongside that, I'm educating myself to become an AI Engineer by following a structured roadmap — covering RAG pipelines, LangChain, agentic systems, and LLM evaluation — and reinforcing each topic by building real projects.
+    </p>
+    <p>
       Beyond coding, I love exploring new frameworks, optimizing Docker-based deployments, and collaborating with other developers to push forward Ethiopia’s growing tech ecosystem.
     </p>
   </div>
